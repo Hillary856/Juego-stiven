@@ -1,0 +1,68 @@
+*{ margin: 0; padding: 0; box-sizing: border-box; }
+
+
+
+
+/* 🎮 Fondo y estilo general */
+body {
+  width: 100%;
+    height: 100vh;
+  overflow: hidden;
+  background: url('https://img.freepik.com/free-vector/sky-background-video-conferencing_23-2148623068.jpg') no-repeat center center/cover;
+  font-family: sans-serif;
+  cursor: crosshair;
+}
+
+/* 📊 Marcadores */
+#puntos, #vidas {
+  position: absolute;
+  top: 10px;
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  text-shadow: 2px 2px 4px black;
+}
+
+#puntos { left: 20px; }
+#vidas { right: 20px; }
+
+/* 🐦 Pájaros */
+.pajaro {
+  position: absolute;
+  width: 80px;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+/* 💀 Game Over */
+#game-over {
+  display: none;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 48px;
+  font-weight: bold;
+  color: red;
+  text-shadow: 3px 3px 5px black;
+}
+
+/* 🔁 Botón reiniciar */
+#reiniciar {
+  display: none;
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 12px 25px;
+  background: #ffcc00;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  cursor: pointer;
+  transition:  0.3s;
+}
+
+#reiniciar:hover {
+  background: #ffaa00;
+}
